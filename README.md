@@ -8,10 +8,3 @@
   <img src="https://www.gitskins.com/api/section/map-legend?username=aayush-sahu30&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
 
-<a href="https://github.com/aayush-sahu30">GitHub</a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=aayush-sahu30&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=aayush-sahu30&mode=dark&v=2026-11-11" width="100%" alt="About Aayush Gupta : Open-source maintainer" />
-</picture>
-
